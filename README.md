@@ -29,8 +29,12 @@ Every factual claim must be supported by identified source evidence. Record iden
 
 Do not publish safety-critical compatibility claims without sufficient authoritative evidence or appropriate validation. Do not treat agent confidence or agreement as evidence.
 
+## License and source rights
+
+Original project documentation and original database structure and compilation are licensed under CC BY 4.0 as described in [LICENSE.md](LICENSE.md). Third-party source material is not relicensed. Record source provenance and applicable restrictions, and do not reproduce material where reuse rights are uncertain.
+
 ## Current status
 
-This repository is an initial project scaffold. The dataset schema, source acceptance criteria, verification workflow and license must be finalized before publishing a verified dataset or inviting external data contributions.
+This repository is an initial project scaffold. The dataset schema, source acceptance criteria and verification workflow must be tested before publishing a verified dataset or inviting external data contributions.
 
 See the [Commons Foundry platform](https://github.com/Commons-Foundry/Platform) for the charter and common participation rules.
